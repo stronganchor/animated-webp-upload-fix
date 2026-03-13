@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Animated WebP Upload Fix
  * Description: Lets animated WebP upload without generating subsizes (which often fails). Forces GD first, allows .webp.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Update URI: https://github.com/stronganchor/animated-webp-upload-fix
  * Author: Strong Anchor Tech
  */
